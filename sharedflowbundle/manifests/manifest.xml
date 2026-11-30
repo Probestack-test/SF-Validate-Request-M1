@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="OAS-ValidateRequest" version="SHA-512:e7d8fbe8bbe3e7424bb9eb426034fe74d1c98656a8dcc2f25794531128c5ffd09d2eb76990ca303387e59cf7f9be2ee9d297b64e254b9834c2e3000d90811e8b"/>
+    </Policies>
+    <ProxyEndpoints/>
+    <Resources/>
+    <SharedFlows>
+        <VersionInfo resourceName="default" version="SHA-512:ad7e93acbc61f4c357eba1c562bd412a963f355f769af0fe3fb96dc5d4d3f027c21ded9c41804797b13ca5f2af5f93d5be047379dbaf9a00d2462fb8a2d4c8b3"/>
+    </SharedFlows>
+    <TargetEndpoints/>
+</Manifest>
